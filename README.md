@@ -18,7 +18,7 @@ Search live Booking.com stays with one HTTPS call — a bearer token, no SDK, no
 
 ```bash
 curl -s "https://api.stayingapi.com/v1/search" \
-  -G --data-urlencode "location=Split, HR" \
+  -G --data-urlencode "location=Split, Croatia" \
   --data-urlencode "platforms=booking" \
   --data-urlencode "limit=5" \
   -H "Authorization: Bearer $STAYINGAPI_KEY" \
@@ -38,7 +38,7 @@ The Booking.com data surface maps to these REST endpoints — each one HTTPS cal
 - **Price compare** — `GET /v1/price-compare` — Cross-OTA price comparison for one property — the flagship endpoint.
 - **Availability** — `GET /v1/availability` — Day-by-day availability for a known listing over a date window.
 - **Listing** — `GET /v1/listing/{platform}/{id}` — Full listing detail — amenities, photos, host, and optional live price.
-- **Reviews** — `GET /v1/reviews` — Normalized, paginated reviews for one listing.
+- **Reviews** — `GET /v1/reviews` — Normalized reviews for one listing.
 - **Account** — `GET /v1/account` — Check your plan, credit balance and rate limit — programmatically.
 
 Full machine contract: [openapi.json](https://api.stayingapi.com/openapi.json). Per-endpoint references: [`endpoints/`](endpoints/).
@@ -54,7 +54,7 @@ Full machine contract: [openapi.json](https://api.stayingapi.com/openapi.json). 
 - **Market-rate intelligence** — Aggregate live Booking.com search results across a destination to build ADR and availability signals for a real-time market view — hotels and short-term rentals together.
 - **Availability monitoring & price-drop alerts** — Poll /v1/availability for a Booking.com property and date range; fire a Slack, email, or Telegram alert on a change or a price drop — shippable from /workflows in minutes.
 - **Travel-agent tooling & hotel-search agents** — Give an AI agent a dependable hotel-search tool: “4-star apartment near Šibenik, July 13–20, 2 adults + 2 kids” → real, normalized Booking.com results via the native MCP server.
-- **Cross-platform price comparison** — One /v1/price-compare call returns every OTA’s price for a property — Booking.com, Airbnb, Vrbo, Google — with computed min / median, so your app shows the cheapest rate without four integrations.
+- **Cross-platform price comparison** — One /v1/price-compare call returns the OTA prices Google Hotels lists for a property (for example Booking.com and Expedia), with computed min / median. To compare specific Airbnb, Vrbo or Booking.com listings, pass them as listings=platform:id.
 
 ---
 
@@ -86,7 +86,7 @@ This is the Booking.com (the OTA) hotel-data API — live hotel and short-term-r
 
 ### Does Booking.com have a public or free API?
 
-Booking.com offers Connectivity and Partner APIs, but they are gated to approved partners (property owners, channel managers, affiliates) and not a self-serve developer API. StayingAPI is the self-serve alternative: 100 free credits, no credit card, and a key in your dashboard immediately — no partner application required.
+Booking.com offers Connectivity and Partner APIs, but they are gated to approved partners (property owners, channel managers, affiliates) and not a self-serve developer API. StayingAPI is the self-serve alternative: 300 free credits, no credit card (fair-use limit on live calls), and a key in your dashboard immediately — no partner application required.
 
 ### How do I get Booking.com data without becoming a partner?
 
