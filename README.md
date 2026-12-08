@@ -8,7 +8,7 @@ Booking.com has no self-serve public API — Connectivity and Partner access is 
 
 This repository is a resource hub for the modern **Booking.com API**: REST endpoints, working code samples in six languages, and recipes you can copy in under five minutes. It is not a maintained SDK (the official typed client is [`@stayingapi/sdk`](https://stayingapi.com/docs/sdk)) — it is a curated set of examples and references that match the machine contract at [openapi.json](https://api.stayingapi.com/openapi.json). Every response is the same unified schema across Airbnb, Booking.com, Vrbo and Google Hotels, so one integration covers them all.
 
-`99.9% uptime SLA` · `Failed calls cost 0 credits` · `Native MCP for AI agents` · `One unified schema`
+`Public status page` · `Failed calls cost 0 credits` · `Native MCP for AI agents` · `One unified schema`
 
 ---
 
