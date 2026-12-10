@@ -86,7 +86,7 @@ This is the Booking.com (the OTA) hotel-data API — live hotel and short-term-r
 
 ### Does Booking.com have a public or free API?
 
-Booking.com offers Connectivity and Partner APIs, but they are gated to approved partners (property owners, channel managers, affiliates) and not a self-serve developer API. StayingAPI is the self-serve alternative: 300 free credits, no credit card (fair-use limit on live calls), and a key in your dashboard immediately — no partner application required.
+Booking.com offers Connectivity and Partner APIs, but they are gated to approved partners (property owners, channel managers, affiliates) and not a self-serve developer API. StayingAPI is the self-serve alternative: 300 free credits (one per person), no credit card (fair-use limit on live calls), and a key in your dashboard immediately, with no partner application. Verify your email to use them on live data.
 
 ### How do I get Booking.com data without becoming a partner?
 
